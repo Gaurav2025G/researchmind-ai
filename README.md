@@ -103,6 +103,11 @@ OPENAI_API_KEY=your_openai_api_key
 
 ---
 
+## 🌍 Live Application
+
+🔗 **https://researchmind-system.streamlit.app/**
+
+---
 ## 📸 Screenshots
 
 > Screenshots will be added after deployment.
