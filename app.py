@@ -3,8 +3,8 @@ import time
 import re
 
 st.set_page_config(
-    page_title="MARS · Multi-Agent Research System",
-    page_icon="🔬",
+    page_title="ResearchMind AI",
+    page_icon="🧠",
     layout="wide",
     initial_sidebar_state="expanded",
 )
